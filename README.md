@@ -142,5 +142,14 @@ it helps others discover it and supports ongoing development.
 
 ---
 
+## ⚖️ Legal
+
+| Page | Link for the stores |
+|---|---|
+| Terms of use | https://github.com/hamimelon-studio/kmp-exercise-timer-release/blob/main/terms.md |
+| Privacy policy | https://github.com/hamimelon-studio/kmp-exercise-timer-release/blob/main/Privacy%20policy.md |
+
+---
+
 **© 2026 Melon Studio**
 _Built with Kotlin Multiplatform. Timed for life._

@@ -1,4 +1,6 @@
-# 🍉 Melon Timer: Multi Timer
+<img src="assets/icon-256.png" width="96" height="96" alt="Melon Timer icon" align="right">
+
+# Melon Timer: Multi Timer
 
 **All your timers, side by side.** Start a countdown for the oven, a rest timer for your next set and a focus session for work, then switch between them with one tap. Each keeps running in the background and lets you know when it's time. Free for Android and iOS, published by Hami Melon.
 

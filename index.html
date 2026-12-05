@@ -4,73 +4,61 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="Melon Timer: countdown, alarm, stopwatch, Pomodoro and workout timers in one app.">
+<meta name="description" content="Melon Timer: countdown, alarm, stopwatch, workout and Pomodoro timers in one app.">
 <title>Melon Timer</title>
-<style>
-:root{--bg:#F4F2EE;--card:#FFFFFF;--text:#1F2A2E;--muted:#5B6B70;--line:#E2DED6;--accent:#0B8F81;--accent-bg:#E3F5F2;--code:#EFEBE4}
-@media (prefers-color-scheme:dark){:root{--bg:#141A1C;--card:#1C2427;--text:#E6ECEC;--muted:#9AABAF;--line:#2C373A;--accent:#3CCFBD;--accent-bg:#17302D;--code:#243034}}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
-a{color:var(--accent)}
-header{border-bottom:1px solid var(--line);background:var(--card)}
-.bar{max-width:820px;margin:0 auto;padding:14px 16px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
-.brand{font-weight:700;color:var(--text);text-decoration:none;font-size:17px}
-nav a{margin-left:16px;text-decoration:none;font-size:15px}
-nav a:first-child{margin-left:0}
-nav a[aria-current]{font-weight:700;color:var(--text)}
-main{max-width:820px;margin:0 auto;padding:24px 16px 48px}
-article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 24px 24px}
-h1{font-size:28px;line-height:1.25;margin:20px 0 12px}
-h2{font-size:20px;margin:32px 0 8px;padding-top:12px;border-top:1px solid var(--line)}
-p,ul{margin:10px 0}
-li{margin:4px 0}
-.table{overflow-x:auto;margin:12px 0}
-table{border-collapse:collapse;width:100%;font-size:15px}
-th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
-th{background:var(--accent-bg)}
-code{background:var(--code);padding:1px 5px;border-radius:4px;font-size:.92em}
-.lead{font-size:18px;color:var(--muted)}
-.buttons{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
-.btn{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
-@media (prefers-color-scheme:dark){.btn{color:#0E1A1B}}
-.btn.alt{background:transparent;color:var(--accent);border:1px solid var(--accent)}
-.note{font-size:14px;color:var(--muted)}
-footer{max-width:820px;margin:0 auto;padding:0 16px 32px;color:var(--muted);font-size:14px}
-@media (max-width:520px){article{padding:4px 16px 16px}h1{font-size:24px}nav a{margin-left:12px}}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="bar"><a class="brand" href="index.html">Melon Timer</a><nav><a href="index.html" aria-current="page">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav></div></header>
+<header class="topbar"><div class="inner"><a class="brand" href="index.html"><span class="dot">🍉</span>Melon Timer</a><nav class="nav" aria-label="Site"><a href="index.html" aria-current="page">Home</a><a href="guide.html">Guide</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></div></header>
 <main>
-<article>
-
-<h1>Melon Timer: Multi Timer</h1>
-<p class="lead">Several kinds of timer in one simple app, for workouts, focus and everyday routines.</p>
+<section class="card hero">
+<div>
+<h1>All your timers, side by side</h1>
+<p class="lead">Start a countdown for the oven, a rest timer for your next set and a focus session for work, then switch between them with one tap. Each keeps running in the background and lets you know when it's time.</p>
 <div class="buttons">
 <a class="btn" href="https://apps.apple.com/app/id6761600210" rel="noopener">App Store</a>
 <a class="btn" href="https://play.google.com/store/apps/details?id=com.mikeapp.timer" rel="noopener">Google Play</a>
+<a class="btn ghost" href="guide.html">Read the guide</a>
 </div>
-<div class="table"><table>
-<tr><th>Timer</th><th>What it does</th></tr>
-<tr><td>Countdown</td><td>A precise countdown for focused work or rest periods</td></tr>
-<tr><td>Alarm clock</td><td>Alarms with a gentle reminder first, repeatable by weekday</td></tr>
-<tr><td>Stopwatch</td><td>Lap tracking with a personal-best marker</td></tr>
-<tr><td>Time flow</td><td>Measures your total flow time through the day</td></tr>
-<tr><td>Tomato timer</td><td>Pomodoro focus sessions with automatic breaks</td></tr>
-<tr><td>Workout timer</td><td>Gym rest and rep tracking with quick-add rep buttons</td></tr>
-</table></div>
-<p>Free, with no account, no in-app purchases and no subscriptions.</p>
-<h2>Help and policies</h2>
-<ul>
-<li><a href="support.html">Support</a>: common questions and how to reach us</li>
-<li><a href="privacy.html">Privacy policy</a></li>
-<li><a href="terms.html">Terms of use</a></li>
-<li><a href="https://github.com/hamimelon-studio/community/discussions" rel="noopener">Community discussions</a></li>
-</ul>
+<p class="note">Free, with no account, no in-app purchases and no subscriptions. Phones and tablets.</p>
+</div>
+<img class="shot" src="assets/screens/01-hero.jpg" alt="Melon Timer with several timers running" width="300" height="533">
+</section>
 
-</article>
+<h2>See it in 30 seconds</h2>
+<div class="videos">
+<figure class="video"><div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/tPvN_M8utyE" title="Melon Timer on iPhone" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><figcaption>iPhone</figcaption></figure>
+<figure class="video"><div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/UrO0PxyT4KQ" title="Melon Timer on Android" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><figcaption>Android</figcaption></figure>
+<figure class="video"><div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/ZtWoc1N21S0" title="Melon Timer on iPad" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><figcaption>iPad</figcaption></figure>
+</div>
+
+<h2>Six timers in one app</h2>
+<div class="grid">
+<a class="card tile" href="guide.html#countdown"><div class="icon">⏳</div><h3>Countdown</h3><p>Set any time with a quick scroll wheel and start.</p></a>
+<a class="card tile" href="guide.html#alarm"><div class="icon">⏰</div><h3>Alarm Clock</h3><p>Wake up at a clock time, on the days you choose, with an optional gentle reminder first.</p></a>
+<a class="card tile" href="guide.html#stopwatch"><div class="icon">⏱️</div><h3>Stopwatch</h3><p>Record laps, see every lap time and spot your personal best.</p></a>
+<a class="card tile" href="guide.html#workout"><div class="icon">🏋️</div><h3>Workout Timer</h3><p>Log reps with one tap and the rest timer restarts on its own.</p></a>
+<a class="card tile" href="guide.html#tomato"><div class="icon">🍅</div><h3>Tomato (Pomodoro)</h3><p>25-minute focus sessions with a heads-up 5 minutes before the end.</p></a>
+<a class="card tile" href="guide.html#melon"><div class="icon">🍉</div><h3>Melon Timer</h3><p>Tap to mark a moment and watch a reminder and an alarm count down from it.</p></a>
+</div>
+
+<h2>Your timer, your style</h2>
+<p>Five looks (Classic, LED Pulse, Bold Arc, Hami Melon and Classic Kid), each in light, dark or system mode. <a href="guide.html#styles">Choose a look</a>.</p>
+<div class="gallery">
+<img src="assets/screens/02-big-digits.jpg" alt="LED Pulse with huge digits" width="300" height="533" loading="lazy">
+<img src="assets/screens/06-workout.jpg" alt="Hami Melon look with the workout timer" width="300" height="533" loading="lazy">
+<img src="assets/screens/08-skins.jpg" alt="The five looks" width="300" height="533" loading="lazy">
+</div>
+
+<h2>Need help?</h2>
+<div class="grid">
+<a class="card tile" href="guide.html"><div class="icon">📘</div><h3>User guide</h3><p>Every timer, step by step.</p></a>
+<a class="card tile" href="support.html"><div class="icon">💬</div><h3>Support and FAQ</h3><p>Alarm tips and how to reach us.</p></a>
+<a class="card tile" href="https://github.com/hamimelon-studio/community/discussions" rel="noopener"><div class="icon">🍉</div><h3>Community</h3><p>Ideas, questions and bug reports.</p></a>
+</div>
+
 </main>
-<footer>Published by Hami Melon (HamiMelon Studio) · <a href="mailto:support.hamimelon.studio@gmail.com">support.hamimelon.studio@gmail.com</a> · <a href="https://github.com/hamimelon-studio/community/discussions">Community</a></footer>
+<footer>Published by Hami Melon (HamiMelon Studio) · <a href="mailto:support.hamimelon.studio@gmail.com">support.hamimelon.studio@gmail.com</a>
+<div class="links"><a href="guide.html">Guide</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="https://github.com/hamimelon-studio/community/discussions" rel="noopener">Community</a></div></footer>
 </body>
 </html>

@@ -4,61 +4,52 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="Help with Melon Timer and how to contact us.">
+<meta name="description" content="Help with Melon Timer: alarm tips, FAQ and how to contact us.">
 <title>Support — Melon Timer</title>
-<style>
-:root{--bg:#F4F2EE;--card:#FFFFFF;--text:#1F2A2E;--muted:#5B6B70;--line:#E2DED6;--accent:#0B8F81;--accent-bg:#E3F5F2;--code:#EFEBE4}
-@media (prefers-color-scheme:dark){:root{--bg:#141A1C;--card:#1C2427;--text:#E6ECEC;--muted:#9AABAF;--line:#2C373A;--accent:#3CCFBD;--accent-bg:#17302D;--code:#243034}}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
-a{color:var(--accent)}
-header{border-bottom:1px solid var(--line);background:var(--card)}
-.bar{max-width:820px;margin:0 auto;padding:14px 16px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
-.brand{font-weight:700;color:var(--text);text-decoration:none;font-size:17px}
-nav a{margin-left:16px;text-decoration:none;font-size:15px}
-nav a:first-child{margin-left:0}
-nav a[aria-current]{font-weight:700;color:var(--text)}
-main{max-width:820px;margin:0 auto;padding:24px 16px 48px}
-article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 24px 24px}
-h1{font-size:28px;line-height:1.25;margin:20px 0 12px}
-h2{font-size:20px;margin:32px 0 8px;padding-top:12px;border-top:1px solid var(--line)}
-p,ul{margin:10px 0}
-li{margin:4px 0}
-.table{overflow-x:auto;margin:12px 0}
-table{border-collapse:collapse;width:100%;font-size:15px}
-th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
-th{background:var(--accent-bg)}
-code{background:var(--code);padding:1px 5px;border-radius:4px;font-size:.92em}
-.lead{font-size:18px;color:var(--muted)}
-.buttons{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
-.btn{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
-@media (prefers-color-scheme:dark){.btn{color:#0E1A1B}}
-.btn.alt{background:transparent;color:var(--accent);border:1px solid var(--accent)}
-.note{font-size:14px;color:var(--muted)}
-footer{max-width:820px;margin:0 auto;padding:0 16px 32px;color:var(--muted);font-size:14px}
-@media (max-width:520px){article{padding:4px 16px 16px}h1{font-size:24px}nav a{margin-left:12px}}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="bar"><a class="brand" href="index.html">Melon Timer</a><nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html" aria-current="page">Support</a></nav></div></header>
+<header class="topbar"><div class="inner"><a class="brand" href="index.html"><span class="dot">🍉</span>Melon Timer</a><nav class="nav" aria-label="Site"><a href="index.html">Home</a><a href="guide.html">Guide</a><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></div></header>
 <main>
-<article>
-<h1>Melon Timer — Support</h1>
-<p><strong>Email:</strong> <a href="mailto:support.hamimelon.studio@gmail.com">support.hamimelon.studio@gmail.com</a><br />
-<strong>In the app:</strong> open the side drawer and tap Feedback (you can include your contact details if you want a reply)</p>
-<p>When you write, please include your phone model, the app version (shown in the side drawer) and what you were doing when the problem happened.</p>
-<h2>Common questions</h2>
-<p><strong>An alarm or timer didn't sound on time. What can I check?</strong><br />
-Alarms are scheduled through your phone's operating system, so a few settings outside the app matter: allow notifications for Melon Timer; on Android, allow "Alarms &amp; reminders" and turn off battery optimisation for the app; check that Do Not Disturb or a Focus mode isn't silencing it; and check the alarm volume.</p>
-<p><strong>Are my timers backed up?</strong><br />
-No. Your timers, records and settings are stored on your device only, and are removed if you uninstall the app or clear its data.</p>
-<p><strong>Does Melon Timer cost anything?</strong><br />
-No. It is free, with no account, no in-app purchases and no subscriptions.</p>
-<h2>Delete your data</h2>
+<div class="doc"><nav class="card toc" aria-label="On this page"><h2>On this page</h2><ol><li><a href="#contact">Contact us</a></li><li><a href="#faq-alarms">Alarms and reminders</a></li><li><a href="#faq-timers">Timers and data</a></li><li><a href="#faq-app">The app</a></li><li><a href="#bug">Reporting a bug</a></li><li><a href="#delete">Delete your data</a></li></ol></nav><article><h1>Melon Timer support</h1>
+<p class="lead">Answers to common questions, and how to reach us.</p>
+
+<h2 id="contact">Contact us</h2>
+<div class="grid">
+<div class="card tile"><div class="icon">✉️</div><h3>Email</h3><p><a href="mailto:support.hamimelon.studio@gmail.com">support.hamimelon.studio@gmail.com</a></p></div>
+<div class="card tile"><div class="icon">📱</div><h3>In the app</h3><p>Open the side drawer and tap Feedback. Include your contact details if you want a reply.</p></div>
+<a class="card tile" href="https://github.com/hamimelon-studio/community/discussions" rel="noopener"><div class="icon">💬</div><h3>Community</h3><p>Ideas, questions and bug reports, in public.</p></a>
+</div>
+<p>When you write, please include your phone model, the app version (shown in the side drawer) and what you were doing when the problem happened. Step-by-step help is in the <a href="guide.html">user guide</a>.</p>
+
+<h2 id="faq-alarms">Alarms and reminders</h2>
+<details open><summary>An alarm or timer didn't sound on time. What can I check?</summary><p>Alarms are scheduled through your phone's operating system, so a few settings outside the app matter: allow notifications for Melon Timer; on Android, allow "Alarms &amp; reminders" and turn off battery optimisation for the app; check that Do Not Disturb or a Focus mode isn't silencing it; and check the alarm volume.</p></details>
+<details><summary>What's the difference between a reminder and an alarm?</summary><p>The reminder is a gentle heads-up before the alarm, for example 5 minutes early. You can mute all reminders with the Reminders switch in Settings; alarms still sound.</p></details>
+<details><summary>Can I use my own sounds?</summary><p>Choose from the app's sounds or your phone's alarm sounds, as a default in Settings or per timer in Edit timers.</p></details>
+
+<h2 id="faq-timers">Timers and data</h2>
+<details><summary>Do timers keep running when I leave the app?</summary><p>Yes. Reminders and alarms keep working in the background, and tapping a notification opens the timer that sent it.</p></details>
+<details><summary>Are my timers backed up?</summary><p>No. Your timers, records and settings are stored on your device only, and are removed if you uninstall the app or clear its data.</p></details>
+
+<h2 id="faq-app">The app</h2>
+<details><summary>Does Melon Timer cost anything?</summary><p>No. It is free, with no account, no in-app purchases and no subscriptions.</p></details>
+<details><summary>Does it work on tablets?</summary><p>Yes, on Android tablets and iPad, with big digits that fit landscape too.</p></details>
+
+<h2 id="bug">Reporting a bug</h2>
+<p>Post in the <a href="https://github.com/hamimelon-studio/community/discussions" rel="noopener">community</a> or email us with:</p>
+<ul>
+<li>your phone or tablet model and its system version (Android or iOS);</li>
+<li>the app version (in the side drawer);</li>
+<li>which timer and look you were using;</li>
+<li>what you did, what you expected, and what happened instead;</li>
+<li>a screenshot or screen recording, if you can.</li>
+</ul>
+
+<h2 id="delete">Delete your data</h2>
 <p>Melon Timer has no account. The only information we can link to you is feedback you sent us. To have it deleted, email <a href="mailto:support.hamimelon.studio@gmail.com">support.hamimelon.studio@gmail.com</a> with the approximate date you sent it. See the <a href="privacy.html">privacy policy</a>.</p>
-</article>
+</article></div>
 </main>
-<footer>Published by Hami Melon (HamiMelon Studio) · <a href="mailto:support.hamimelon.studio@gmail.com">support.hamimelon.studio@gmail.com</a> · <a href="https://github.com/hamimelon-studio/community/discussions">Community</a></footer>
+<footer>Published by Hami Melon (HamiMelon Studio) · <a href="mailto:support.hamimelon.studio@gmail.com">support.hamimelon.studio@gmail.com</a>
+<div class="links"><a href="guide.html">Guide</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="https://github.com/hamimelon-studio/community/discussions" rel="noopener">Community</a></div></footer>
 </body>
 </html>

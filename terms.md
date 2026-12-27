@@ -1,7 +1,7 @@
 # Terms of Use — Melon Timer
 
 **Effective date:** 29 November 2026
-**Publisher:** Hami Melon
+**Publisher:** HamiMelon Studio
 **Contact:** bhw8412@hotmail.com
 
 These terms apply when you use Melon Timer ("the app"; listed as "Melon Timer: Multi Timer") on Android or iOS. By installing or using the app you agree to them. If you got the app from the App Store, Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies; where the two differ for an App Store copy, Apple's agreement wins.

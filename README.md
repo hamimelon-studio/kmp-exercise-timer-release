@@ -2,7 +2,7 @@
 
 # Melon Timer: Multi Timer
 
-**All your timers, side by side.** Start a countdown for the oven, a rest timer for your next set and a focus session for work, then switch between them with one tap. Each keeps running in the background and lets you know when it's time. Free for Android and iOS, published by Hami Melon.
+**All your timers, side by side.** Start a countdown for the oven, a rest timer for your next set and a focus session for work, then switch between them with one tap. Each keeps running in the background and lets you know when it's time. Free for Android and iOS, published by HamiMelon Studio.
 
 [![Download on the App Store](https://img.shields.io/badge/App_Store-Download-0D96F6?logo=apple&logoColor=white&style=for-the-badge)](https://apps.apple.com/app/id6761600210)
 [![Get it on Google Play](https://img.shields.io/badge/Google_Play-Get_it-34A853?logo=googleplay&logoColor=white&style=for-the-badge)](https://play.google.com/store/apps/details?id=com.mikeapp.timer)
@@ -55,4 +55,4 @@ The store listings currently link to the Markdown versions, which stay where the
 - Email: [support.hamimelon.studio@gmail.com](mailto:support.hamimelon.studio@gmail.com)
 - [YouTube](https://www.youtube.com/@hamimelonstudio) · [Instagram](https://www.instagram.com/hamimelon.studio/) · [TikTok](https://www.tiktok.com/@mikethesimmer_fly)
 
-© 2026 Hami Melon
+© 2026 HamiMelon Studio

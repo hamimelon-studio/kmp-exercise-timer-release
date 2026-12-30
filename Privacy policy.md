@@ -1,10 +1,24 @@
 # Privacy Policy for Melon Timer
 
-**Effective date:** 30 December 2026, from Melon Timer 1.2.0  
+**Effective date:** 31 December 2026, from Melon Timer 1.2.0  
 **Publisher:** HamiMelon Studio  
 **Contact:** support.hamimelon.studio@gmail.com
 
 Your timers stay on your device. There is no account and no advertising. The app sends a few usage counts, reports about crashes, and the feedback you choose to write. When you choose a place on a map, Apple or Google sees what you look for. This page says exactly what is in them.
+
+---
+
+## Location
+
+Melon Timer accesses your location, precise or approximate, **only for its Nearby alarms**: alarms that ring when you arrive at a place, leave it or stay there.
+
+- **Access:** only with your permission, and only after you switch on a Nearby alarm or touch "Where I am" on the map. If you allow it all the time, the app also uses your location **in the background, when it is closed or not in use**, so that the alarm can ring at the place.
+- **Use:** to work out how far the place is, to ring when you arrive, leave or stay, and to show the map where you are when you touch "Where I am". Never for advertising, usage counts or a profile of you.
+- **Collection and storage:** we do not collect your location. It is worked out on your device, is not sent to us, and no history of where you were is kept. The app saves the place you chose, whether you are there now, and since when, on your device only.
+- **Sharing:** we do not share or sell it. Only when you touch "Where I am" does the map service of your phone (Google on Android, Apple on iPhone and iPad) receive that position, to show the map there and find the name of the place.
+- **Your choice:** switch off a single alarm, or all of them with **Location** in the settings of the app, or take the permission back in the settings of your phone. Everything else in the app works without it.
+
+The sections below say more.
 
 ---
 
